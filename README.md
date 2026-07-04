@@ -66,16 +66,18 @@ Library-Management-System-Java
 
 ---
 
-## 📚 OOP Concepts Used
+## 📚 Java Concepts Demonstrated
 
-- Classes & Objects
+- Object-Oriented Programming (OOP)
 - Inheritance
 - Encapsulation
-- Method Overriding
 - Exception Handling
-- Collections Framework
 - File Handling
-
+- Collections Framework (ArrayList)
+- Constructor Overloading
+- Method Overriding
+- Static Members
+- Custom Exceptions
 ---
 
 ## 🚀 How to Run
