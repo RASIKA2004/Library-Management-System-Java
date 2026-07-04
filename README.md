@@ -116,14 +116,36 @@ java LibraryDemo
 
 ---
 
-## 🔮 Future Enhancements
+---
 
-- Login Authentication
-- Database Integration (MySQL)
-- Book Due Date Management
-- Fine Calculation Based on Days
-- GUI using Java Swing or JavaFX
-- Online Library Portal
+## 📊 UML Class Diagram
+
+See:
+
+- docs/Class-Diagram.md
+
+---
+
+## 🔄 System Flowchart
+
+See:
+
+- docs/Flowchart.md
+
+
+## Future Scope
+
+- MySQL Database Integration
+- Admin Login
+- Student Login
+- Barcode Scanner
+- Fine Payment Module
+- Email Notifications
+- Book Reservation
+- Java Swing GUI
+- JavaFX Interface
+- Cloud Database
+
 
 ---
 
